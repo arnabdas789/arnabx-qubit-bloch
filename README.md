@@ -10,3 +10,6 @@
 ---
 
 - **Live Engine:** [https://arnabdas789.github.io/arnabx-qubit-bloch/](https://arnabdas789.github.io/arnabx-qubit-bloch/)
+
+---
+⚡ **Part of the [31-Pillar ArnabX Ecosystem](https://github.io)** • Verified Autonomous Build
